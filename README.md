@@ -344,7 +344,8 @@ Through this project I gained practical experience in:
 
 💼 Aspiring Data Analyst
 
-📧 Email: bandhamraju2@gmail.com
+📧 Email: 
+bandhamraju2@gmail.com
 
 🔗 LinkedIn:
 https://www.linkedin.com/in/raju-bandham-945702426/
